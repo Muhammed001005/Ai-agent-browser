@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Godot
+.godot/
+export/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App data / generated games
+*.zip
